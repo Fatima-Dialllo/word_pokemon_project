@@ -1,0 +1,44 @@
+<header class="app-header">
+  <div class="header-content">
+    <h1>{{ 'app.title' | translate }}</h1>
+    <app-language-selector></app-language-selector>
+  </div>
+</header>
+
+<main>
+  <router-outlet></router-outlet>
+</main>
+
+<app-footer></app-footer>
+
+<style>
+  .app-header {
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .app-header h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 0;
+  }
+
+  main {
+    min-height: calc(100vh - 80px);
+    background: #f9fafb;
+  }
+</style>
